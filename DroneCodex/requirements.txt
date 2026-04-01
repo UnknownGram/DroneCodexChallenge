@@ -1,0 +1,9 @@
+dronekit==2.9.2
+pymavlink>=2.4.41
+opencv-python>=4.10.0
+ultralytics>=8.3.0
+numpy>=1.26.0
+python-dotenv>=1.0.1
+openai>=1.60.0
+sounddevice>=0.4.7
+soundfile>=0.12.1
